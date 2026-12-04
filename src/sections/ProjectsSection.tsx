@@ -55,7 +55,7 @@ export default function ProjectsSection() {
             <div className="flex gap-3">
               {project.liveUrl && (
                 <SketchButton href={project.liveUrl} primary newTab>
-                  Live ↗
+                  {project.liveLabel ?? "Live"} ↗
                 </SketchButton>
               )}
               {project.repoUrl && (

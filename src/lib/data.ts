@@ -109,6 +109,8 @@ export const projects: Project[] = [
     description:
       "A privacy-first Chrome extension that drafts Gmail replies in the user's own writing style with Chrome's built-in Gemini Nano model. No OAuth, backend, cloud AI or analytics: email content never leaves the browser.",
     tech: ["JavaScript", "Chrome Extensions (MV3)", "Chrome Prompt API", "Gemini Nano"],
+    liveUrl: "https://chromewebstore.google.com/detail/yuyutsu/hjiaohfeffeadipopfmndjbdkmfkjabe",
+    liveLabel: "Add to Chrome",
     repoUrl: "https://github.com/yaswanthkumardamarla-dev/Yuyutsu",
   },
   {

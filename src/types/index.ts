@@ -26,6 +26,8 @@ export interface Project {
   description: string;
   tech: string[];
   liveUrl?: string;
+  /** Button text for liveUrl; defaults to "Live". */
+  liveLabel?: string;
   repoUrl?: string;
   highlight?: string;
   /** Shown as a full-width card at the top of the grid. */
